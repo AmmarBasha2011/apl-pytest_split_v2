@@ -1,20 +1,20 @@
 {
-  "name": "pytest_split_v2",
-  "package": "pytest-split-v2",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_split_v2 — مكتبة pytest_split للغة APL للغة APL",
-  "description": "مكتبة pytest_split للغة APL. كلمات عربية للغة APL تلف حزمة pytest_split.",
-  "entry": "pytest_split_v2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-split-v2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_split_v2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_split_v2"
+ "name": "pytest_split_v2",
+ "package": "pytest-split-v2",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_split_v2 للغة APL",
+ "description": "مكتبة pytest_split للغة APL. كلمات عربية للغة APL تلف حزمة pytest_split.",
+ "entry": "pytest_split_v2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-split-v2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_split_v2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_split_v2"
 }
